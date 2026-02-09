@@ -1,0 +1,136 @@
+Phase 1: “Ich sehe eine Karte”
+
+Ziel: eine Page rendert eine Karte. Keine Layer, kein Store, keine API. Nur “Map erscheint”.
+
+Dateien in dieser Reihenfolge:
+
+src/app/config/env.ts
+→ liest VITE_MAPTILER_KEY
+
+src/features/map/map.create.ts
+→ createMap(container) mit MapTiler style
+
+src/features/map/MapView.tsx
+→ mountet createMap in ein <div ref=...>
+
+src/pages/MapPage.tsx
+→ zeigt <MapView /> fullscreen
+
+Checkpoint: Browser zeigt Map.
+
+Phase 2: “Ich kann die Karte von außen steuern”
+
+Ziel: du kannst aus einer Page sagen “zoome nach Berlin” oder “fit bounds”.
+
+Dateien (weiter so):
+5) src/features/map/map.types.ts
+→ definiert MapViewApi (setView, fitToGeoJson)
+
+src/features/map/map.api.ts
+→ createMapViewApi(getMap) implementiert setView + fitToGeoJson
+
+src/features/map/MapView.tsx erweitern
+→ forwardRef + useImperativeHandle → Page bekommt API
+
+src/pages/MapPage.tsx
+→ const ref = useRef<MapViewApi>(null)
+→ Button ruft ref.current?.setView(...)
+
+Checkpoint: Button bewegt/zoomt die Karte.
+
+Phase 3: “Ich kann GeoJSON als Layer anzeigen”
+
+Ziel: du lädst public/datasets/data.geojson und siehst Punkte/Linien/Polygone.
+
+Dateien:
+9) src/shared/types/geojson.ts
+→ minimale GeoJSON-Typen (FeatureCollection etc.)
+
+src/features/map/map.sources.ts
+→ upsertGeoJsonSource(map, sourceId, data)
+
+src/features/map/map.layers.ts
+→ ensureDatasetLayer(map, id, kind, style)
+→ setLayerVisibility(...)
+
+src/features/map/services/datasets.service.ts
+→ lädt aus /datasets/<id>.geojson (public)
+
+src/features/map/map.api.ts erweitern
+→ upsertDatasetLayer, setDatasetVisibility, removeDatasetLayer
+
+src/pages/MapPage.tsx
+→ im useEffect dataset laden + upsertDatasetLayer
+
+Checkpoint: GeoJSON erscheint als Layer, du kannst ihn an/aus schalten.
+
+Phase 4: “Routing mit Zwischenstopps (UI + Map)”
+
+Ziel: Wegpunkte anzeigen + Route zeichnen, Backend später anschließen.
+
+Dateien:
+15) src/features/map/map.routing.ts
+→ setWaypointsOnMap(map, wps) zeichnet Marker
+→ drawRouteOnMap(map, geojson) zeichnet Linie
+→ clearRoute(map)
+
+src/features/map/map.types.ts erweitern
+→ RouteWaypoint, RouteResult
+
+src/features/map/map.api.ts erweitern
+→ setWaypoints, drawRoute, clearRoute
+
+src/pages/MapPage.tsx
+→ Button setzt dummy-waypoints + dummy-line (oder später backend)
+
+Checkpoint: Klick auf Button: Marker + Linie erscheinen.
+
+Optional erst danach:
+19) src/shared/lib/http.ts
+20) src/features/map/services/routing.service.ts
+→ backend call POST /routing/route
+
+(aber du kannst Routing-Rendering auch erst ohne Backend testen)
+
+Phase 5: “Heatmap genehmigter Routen”
+
+Ziel: Heatmap-Layer an/aus; Daten kommen idealerweise als Punkte.
+
+Dateien:
+21) src/features/map/map.heatmap.ts
+→ showHeatmap(map, pointsFc)
+→ setHeatmapVisibility, clearHeatmap
+
+src/features/map/map.types.ts erweitern
+→ HeatmapInput (points oder lines)
+
+src/features/map/map.api.ts erweitern
+→ showApprovedHeatmap, setHeatmapVisibility, clearHeatmap
+
+src/features/map/services/heatmap.service.ts
+→ lädt points/lines für einen GST
+
+src/pages/MapPage.tsx
+→ Button: heatmap laden + anzeigen
+
+Checkpoint: Heatmap erscheint und ist toggelbar.
+
+Phase 6: “Aufräumen + Stabil machen”
+
+Ziel: du hast jetzt alle 3 Features. Jetzt strukturierst du es sauber.
+
+map.store.ts einführen (falls du es noch nicht brauchst: später)
+
+Registry datasetId -> { kind, sourceId, layerId }
+
+hält “Map ist ready” Flag
+
+hält aktive toggles / selections
+
+UI Panels (optional)
+
+LayerPanel (toggle/opacity)
+
+RoutingPanel (Waypoints hinzufügen/verschieben)
+
+HeatmapPanel (GST auswählen, Zeitschnitt)
