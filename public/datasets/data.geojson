@@ -1,0 +1,902 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.32484, 52.42859]
+      },
+      "properties": {
+        "title": "Elisabeth Adler / Katharina Käpernick",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/1",
+        "description": "&#34;Adler, Elisabeth; Kaepernick, Katharina&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-adler-kaepernick.pdf\u003Cbr\u003EKönigsbergerstr. 1, 12207 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/1\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/1",
+        "data": {
+          "kindertagespflegestelle": "\"Adler, Elisabeth; Kaepernick, Katharina\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-adler-kaepernick.pdf",
+          "name": "Elisabeth Adler / Katharina Käpernick",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Königsbergerstr. 1, 12207 Berlin",
+          "plz": "12207",
+          "telefon": "0176 2273 4272",
+          "_wgs84_lat": 52.4285886,
+          "_wgs84_lon": 13.3248417
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.32484, 52.42859]
+      },
+      "properties": {
+        "title": "Carola Groß, Latifa Maslinski",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/31",
+        "description": "&#34;Groß,Carola; Maslinski, Latifa&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-gross-maslinski.pdf\u003Cbr\u003EKönigsbergerstr. 1, 12207 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/31\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/31",
+        "data": {
+          "kindertagespflegestelle": "\"Groß,Carola; Maslinski, Latifa\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-gross-maslinski.pdf",
+          "name": "Carola Groß, Latifa Maslinski",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Königsbergerstr. 1, 12207 Berlin",
+          "plz": "12207",
+          "telefon": "0176 72125463",
+          "_wgs84_lat": 52.4285886,
+          "_wgs84_lon": 13.3248417
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.27284, 52.45754]
+      },
+      "properties": {
+        "title": "Laura Banek",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/4",
+        "description": "&#34;Banek, Laura&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/laura-banek.pdf\u003Cbr\u003EFlanaganstr. 39, 14195 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/4\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/4",
+        "data": {
+          "kindertagespflegestelle": "\"Banek, Laura\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/laura-banek.pdf",
+          "name": "Laura Banek",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Flanaganstr. 39, 14195 Berlin",
+          "plz": "14195",
+          "telefon": "0173 393 41 05",
+          "_wgs84_lat": 52.4575407,
+          "_wgs84_lon": 13.2728374
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.34449, 52.46097]
+      },
+      "properties": {
+        "title": "Stefanie Bauer",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/7",
+        "description": "&#34;Bauer, Stefanie&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-stefanie-bauer.pdf\u003Cbr\u003EGöttinger Str. 9, 12169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/7\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/7",
+        "data": {
+          "kindertagespflegestelle": "\"Bauer, Stefanie\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-stefanie-bauer.pdf",
+          "name": "Stefanie Bauer",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Göttinger Str. 9, 12169 Berlin",
+          "plz": "12169",
+          "telefon": "01577 3822553",
+          "_wgs84_lat": 52.4609655,
+          "_wgs84_lon": 13.3444916
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.30599, 52.44176]
+      },
+      "properties": {
+        "title": "Sabine Behm, Angela Spangenberg",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/10",
+        "description": "&#34;Behm, Sabine; Spangenberg, Angela&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund_behm_spangenberg.pdf\u003Cbr\u003ETietzenweg 76c, 12203 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/10\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/10",
+        "data": {
+          "kindertagespflegestelle": "\"Behm, Sabine; Spangenberg, Angela\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund_behm_spangenberg.pdf",
+          "name": "Sabine Behm, Angela Spangenberg",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Tietzenweg 76c, 12203 Berlin",
+          "plz": "12203",
+          "telefon": "0157 51638122",
+          "_wgs84_lat": 52.4417573,
+          "_wgs84_lon": 13.3059937
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.3326, 52.4657]
+      },
+      "properties": {
+        "title": "Birgit Bittrich",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/13",
+        "description": "&#34;Bittrich, Birgit&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-biggi-bittrich.pdf\u003Cbr\u003EHolsteinische Str. 25, 12161\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/13\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/13",
+        "data": {
+          "kindertagespflegestelle": "\"Bittrich, Birgit\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-biggi-bittrich.pdf",
+          "name": "Birgit Bittrich",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Holsteinische Str. 25, 12161",
+          "plz": "12161",
+          "telefon": "85 07 50 00 o. 0179 60 60 165",
+          "_wgs84_lat": 52.4657027,
+          "_wgs84_lon": 13.332601
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.30356, 52.42501]
+      },
+      "properties": {
+        "title": "Yvonne Colucci",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/16",
+        "description": "&#34;Colucci, Yvonne&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-yvonne-colucci.pdf\u003Cbr\u003EOrtlerweg 5b, 12207 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/16\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/16",
+        "data": {
+          "kindertagespflegestelle": "\"Colucci, Yvonne\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-yvonne-colucci.pdf",
+          "name": "Yvonne Colucci",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Ortlerweg 5b, 12207 Berlin",
+          "plz": "12207",
+          "telefon": "833 16 52",
+          "_wgs84_lat": 52.4250059,
+          "_wgs84_lon": 13.3035611
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.34363, 52.44649]
+      },
+      "properties": {
+        "title": "Michaela Ehlers",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/19",
+        "description": "&#34;Ehlers, Michaela&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-ehlers-fischer.pdf\u003Cbr\u003EAlbrechstr. 68, 12167 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/19\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/19",
+        "data": {
+          "kindertagespflegestelle": "\"Ehlers, Michaela\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-ehlers-fischer.pdf",
+          "name": "Michaela Ehlers",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Albrechstr. 68, 12167 Berlin",
+          "plz": "12167",
+          "telefon": "0160 4810465",
+          "_wgs84_lat": 52.4464863,
+          "_wgs84_lon": 13.343626
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.31841, 52.4207]
+      },
+      "properties": {
+        "title": "Jasmin Fritz",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/22",
+        "description": "&#34;Fritz, Jasmin&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-jasmin-fritz-neu.pdf\u003Cbr\u003EHochstr. 6, 12209 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/22\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/22",
+        "data": {
+          "kindertagespflegestelle": "\"Fritz, Jasmin\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-jasmin-fritz-neu.pdf",
+          "name": "Jasmin Fritz",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Hochstr. 6, 12209 Berlin",
+          "plz": "12209",
+          "telefon": "0172 806 47 09",
+          "_wgs84_lat": 52.4207049,
+          "_wgs84_lon": 13.3184068
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.26162, 52.42022]
+      },
+      "properties": {
+        "title": "Anja Glowatzki",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/25",
+        "description": "&#34;Glowatzki, Anja&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-anja-glowatzki.pdf\u003Cbr\u003EHeimat 57a, 14165 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/25\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/25",
+        "data": {
+          "kindertagespflegestelle": "\"Glowatzki, Anja\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-anja-glowatzki.pdf",
+          "name": "Anja Glowatzki",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Heimat 57a, 14165 Berlin",
+          "plz": "14165",
+          "telefon": "815 57 07",
+          "_wgs84_lat": 52.420218,
+          "_wgs84_lon": 13.2616198
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.31204, 52.43823]
+      },
+      "properties": {
+        "title": "Johanna Greiner-Bär",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/28",
+        "description": "&#34;Greiner-Baer, Johanna&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-johanna-greiner-baer_neu.pdf\u003Cbr\u003ELukas-Cranach-Str. 3, 12203 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/28\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/28",
+        "data": {
+          "kindertagespflegestelle": "\"Greiner-Baer, Johanna\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-johanna-greiner-baer_neu.pdf",
+          "name": "Johanna Greiner-Bär",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Lukas-Cranach-Str. 3, 12203 Berlin",
+          "plz": "12203",
+          "telefon": "0163 633 89 94",
+          "_wgs84_lat": 52.4382316,
+          "_wgs84_lon": 13.3120412
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.32645, 52.45602]
+      },
+      "properties": {
+        "title": "Kathrin Roese / Kirstin Pallas",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/34",
+        "description": "&#34;Roese, Kathrin / Pallas, Kirstin&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-kathrin-hacke-kirstin-pallas.pdf\u003Cbr\u003EHeesestr. 5, 12167 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/34\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/34",
+        "data": {
+          "kindertagespflegestelle": "\"Roese, Kathrin / Pallas, Kirstin\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-kathrin-hacke-kirstin-pallas.pdf",
+          "name": "Kathrin Roese / Kirstin Pallas",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Heesestr. 5, 12167 Berlin",
+          "plz": "12167",
+          "telefon": "793 59 45",
+          "_wgs84_lat": 52.4560199,
+          "_wgs84_lon": 13.3264493
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.323, 52.45218]
+      },
+      "properties": {
+        "title": "Sylvia Hackradt",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/37",
+        "description": "&#34;Hackradt, Sylvia&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sylvia-hackradt.pdf\u003Cbr\u003EMartinstr. 4,12167 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/37\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/37",
+        "data": {
+          "kindertagespflegestelle": "\"Hackradt, Sylvia\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sylvia-hackradt.pdf",
+          "name": "Sylvia Hackradt",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Martinstr. 4,12167 Berlin",
+          "plz": "12167",
+          "telefon": "7929475",
+          "_wgs84_lat": 52.4521754,
+          "_wgs84_lon": 13.3230013
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.30745, 52.44579]
+      },
+      "properties": {
+        "title": "Sabrina Hager",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/40",
+        "description": "&#34;Hager, Sabrina&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sabrina-hager.pdf\u003Cbr\u003EMoltkestr.7, 12203 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/40\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/40",
+        "data": {
+          "kindertagespflegestelle": "\"Hager, Sabrina\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sabrina-hager.pdf",
+          "name": "Sabrina Hager",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Moltkestr.7, 12203 Berlin",
+          "plz": "12203",
+          "telefon": "0163 52,44394",
+          "_wgs84_lat": 52.4457933,
+          "_wgs84_lon": 13.307446
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.26497, 52.40749]
+      },
+      "properties": {
+        "title": "Anja Helmers",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/43",
+        "description": "&#34;Helmers, Anja&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-anja-helmers.pdf\u003Cbr\u003EAlt-Schönow 8, 14165 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/43\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/43",
+        "data": {
+          "kindertagespflegestelle": "\"Helmers, Anja\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-anja-helmers.pdf",
+          "name": "Anja Helmers",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Alt-Schönow 8, 14165 Berlin",
+          "plz": "14165",
+          "telefon": "030 88669282",
+          "_wgs84_lat": 52.4074932,
+          "_wgs84_lon": 13.2649661
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.27244, 52.42551]
+      },
+      "properties": {
+        "title": "Christine Heß",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/46",
+        "description": "&#34;Hess, Christine&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-christine-hess.pdf\u003Cbr\u003ENienkemperstr. 43, 14167 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/46\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/46",
+        "data": {
+          "kindertagespflegestelle": "\"Hess, Christine\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-christine-hess.pdf",
+          "name": "Christine Heß",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Nienkemperstr. 43, 14167 Berlin",
+          "plz": "14167",
+          "telefon": "817 69 59",
+          "_wgs84_lat": 52.4255082,
+          "_wgs84_lon": 13.2724383
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.32843, 52.45652]
+      },
+      "properties": {
+        "title": "Frau Peukert, Katrin Hensel",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/49",
+        "description": "&#34;Peukert, Frau; Hensel, Katrin&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-rensch-hensel.pdf\u003Cbr\u003ESüdendstr. 58, 12169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/49\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/49",
+        "data": {
+          "kindertagespflegestelle": "\"Peukert, Frau; Hensel, Katrin\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-rensch-hensel.pdf",
+          "name": "Frau Peukert, Katrin Hensel",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Südendstr. 58, 12169 Berlin",
+          "plz": "12169",
+          "telefon": "7927327",
+          "_wgs84_lat": 52.4565231,
+          "_wgs84_lon": 13.328432
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.33514, 52.45915]
+      },
+      "properties": {
+        "title": "Daniela, Hiß",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/52",
+        "description": "&#34;Hiß, Daniela&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_daniela_hiss.pdf\u003Cbr\u003ESchönhauser Str. 13, 1169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/52\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/52",
+        "data": {
+          "kindertagespflegestelle": "\"Hiß, Daniela\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_daniela_hiss.pdf",
+          "name": "Daniela, Hiß",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Schönhauser Str. 13, 1169 Berlin",
+          "plz": "12169",
+          "telefon": "0176 22743058",
+          "_wgs84_lat": 52.4591519,
+          "_wgs84_lon": 13.3351419
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.25133, 52.42499]
+      },
+      "properties": {
+        "title": "Nancy Nitz",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/55",
+        "description": "&#34;Nitz, Nancy&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-nancy-nitz.pdf\u003Cbr\u003EBismarckstr. 6, 14165 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/55\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/55",
+        "data": {
+          "kindertagespflegestelle": "\"Nitz, Nancy\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-nancy-nitz.pdf",
+          "name": "Nancy Nitz",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Bismarckstr. 6, 14165 Berlin",
+          "plz": "14165",
+          "telefon": "0163 1666045",
+          "_wgs84_lat": 52.4249907,
+          "_wgs84_lon": 13.2513292
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.3281, 52.45789]
+      },
+      "properties": {
+        "title": "Mariam Ricker, Viola Oschmann",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/58",
+        "description": "&#34;Ricker, Mariam; Oschmann, Viola&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-ricker-oschmann.pdf\u003Cbr\u003EBergstr. 5, 12169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/58\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/58",
+        "data": {
+          "kindertagespflegestelle": "\"Ricker, Mariam; Oschmann, Viola\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-ricker-oschmann.pdf",
+          "name": "Mariam Ricker, Viola Oschmann",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Bergstr. 5, 12169 Berlin",
+          "plz": "12169",
+          "telefon": "",
+          "_wgs84_lat": 52.4578863,
+          "_wgs84_lon": 13.3281013
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.24802, 52.45204]
+      },
+      "properties": {
+        "title": "Christine Petersen",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/61",
+        "description": "&#34;Petersen, Christine&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-christine-petersen.pdf\u003Cbr\u003EEggepfad 10a, 14163 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/61\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/61",
+        "data": {
+          "kindertagespflegestelle": "\"Petersen, Christine\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-christine-petersen.pdf",
+          "name": "Christine Petersen",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Eggepfad 10a, 14163 Berlin",
+          "plz": "14163",
+          "telefon": "0174 3549773",
+          "_wgs84_lat": 52.4520391,
+          "_wgs84_lon": 13.2480153
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.13147, 52.41208]
+      },
+      "properties": {
+        "title": "Debbie Praetzel",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/64",
+        "description": "&#34;Praetzel, Debbie&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-debbie-praetzel.pdf\u003Cbr\u003EGlienicker Str. 68, 14109 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/64\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/64",
+        "data": {
+          "kindertagespflegestelle": "\"Praetzel, Debbie\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-debbie-praetzel.pdf",
+          "name": "Debbie Praetzel",
+          "anzahl_der_plaetze": "3",
+          "anschrift": "Glienicker Str. 68, 14109 Berlin",
+          "plz": "14109",
+          "telefon": "28 50 58 76",
+          "_wgs84_lat": 52.4120799,
+          "_wgs84_lon": 13.1314701
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.34775, 52.44988]
+      },
+      "properties": {
+        "title": "Kerstin Platzöder",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/67",
+        "description": "&#34;Platzöder, Kerstin&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/profil-kerstin-platzoeder-.pdf\u003Cbr\u003ESteglitzer Damm 108, 12169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/67\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/67",
+        "data": {
+          "kindertagespflegestelle": "\"Platzöder, Kerstin\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/profil-kerstin-platzoeder-.pdf",
+          "name": "Kerstin Platzöder",
+          "anzahl_der_plaetze": "3",
+          "anschrift": "Steglitzer Damm 108, 12169 Berlin",
+          "plz": "12169",
+          "telefon": "0176 52129842",
+          "_wgs84_lat": 52.4498755,
+          "_wgs84_lon": 13.3477508
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.31952, 52.41621]
+      },
+      "properties": {
+        "title": "Elke Keilhack",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/70",
+        "description": "&#34;Keilhack, Elke&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-elke-keilhack.pdf\u003Cbr\u003EWoltmannweg 34, 12209 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/70\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/70",
+        "data": {
+          "kindertagespflegestelle": "\"Keilhack, Elke\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-elke-keilhack.pdf",
+          "name": "Elke Keilhack",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Woltmannweg 34, 12209 Berlin",
+          "plz": "12209",
+          "telefon": "0157 72 88 36 69",
+          "_wgs84_lat": 52.4162126,
+          "_wgs84_lon": 13.3195186
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.29616, 52.4419]
+      },
+      "properties": {
+        "title": "Elke Perlwitz, Irina Jung",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/73",
+        "description": "&#34;Perlwitz, Elke; Jung, Irina&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-perlwitz-zeiseler.pdf\u003Cbr\u003EBaseler Str. 13, 12205 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/73\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/73",
+        "data": {
+          "kindertagespflegestelle": "\"Perlwitz, Elke; Jung, Irina\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-perlwitz-zeiseler.pdf",
+          "name": "Elke Perlwitz, Irina Jung",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Baseler Str. 13, 12205 Berlin",
+          "plz": "12205",
+          "telefon": "54 59 88 47",
+          "_wgs84_lat": 52.4418956,
+          "_wgs84_lon": 13.2961574
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.24697, 52.42292]
+      },
+      "properties": {
+        "title": "Gertrud Michael-Boldt",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/76",
+        "description": "&#34;Michael-Boldt, Gertrud&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/verbundpflegestelle-sonnenscheinkinder-in-berlin-zehlendorf_michael-boldt_rathmann.pdf\u003Cbr\u003ESchmückertstr. 11, 14165 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/76\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/76",
+        "data": {
+          "kindertagespflegestelle": "\"Michael-Boldt, Gertrud\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/verbundpflegestelle-sonnenscheinkinder-in-berlin-zehlendorf_michael-boldt_rathmann.pdf",
+          "name": "Gertrud Michael-Boldt",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Schmückertstr. 11, 14165 Berlin",
+          "plz": "14165",
+          "telefon": "3049987219",
+          "_wgs84_lat": 52.4229184,
+          "_wgs84_lon": 13.246974
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.25436, 52.45408]
+      },
+      "properties": {
+        "title": "Judith Hoffmann",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/79",
+        "description": "&#34;Hoffmann, Judith&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-judith-hoffmann.pdf\u003Cbr\u003ESprungschanzenweg 80g, 14169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/79\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/79",
+        "data": {
+          "kindertagespflegestelle": "\"Hoffmann, Judith\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-judith-hoffmann.pdf",
+          "name": "Judith Hoffmann",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Sprungschanzenweg 80g, 14169 Berlin",
+          "plz": "14169",
+          "telefon": "814 98 421",
+          "_wgs84_lat": 52.4540802,
+          "_wgs84_lon": 13.2543644
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.22241, 52.42673]
+      },
+      "properties": {
+        "title": "Katharina Scheffold",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/82",
+        "description": "&#34;Scheffold, Katharina&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-katharina-scheffold.pdf\u003Cbr\u003EParforceheide 67, 14163 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/82\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/82",
+        "data": {
+          "kindertagespflegestelle": "\"Scheffold, Katharina\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-katharina-scheffold.pdf",
+          "name": "Katharina Scheffold",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Parforceheide 67, 14163 Berlin",
+          "plz": "14163",
+          "telefon": "803 77 58",
+          "_wgs84_lat": 52.4267285,
+          "_wgs84_lon": 13.2224061
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.25049, 52.42354]
+      },
+      "properties": {
+        "title": "Kathrin Wedde",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/85",
+        "description": "&#34;Wedde, Kathrin&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-kathrin-wedde.pdf\u003Cbr\u003EGertraudstr. 1-3, 14165 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/85\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/85",
+        "data": {
+          "kindertagespflegestelle": "\"Wedde, Kathrin\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-kathrin-wedde.pdf",
+          "name": "Kathrin Wedde",
+          "anzahl_der_plaetze": "3",
+          "anschrift": "Gertraudstr. 1-3, 14165 Berlin",
+          "plz": "14165",
+          "telefon": "80 21 623",
+          "_wgs84_lat": 52.4235376,
+          "_wgs84_lon": 13.2504898
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.35118, 52.43402]
+      },
+      "properties": {
+        "title": "Heidi Westphal",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/88",
+        "description": "&#34;Westphal, Heidi&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-einzelkindertagespflege-frau-westphal.pdf\u003Cbr\u003EPaul-Schneider Straße 43, 12247 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/88\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/88",
+        "data": {
+          "kindertagespflegestelle": "\"Westphal, Heidi\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-einzelkindertagespflege-frau-westphal.pdf",
+          "name": "Heidi Westphal",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Paul-Schneider Straße 43, 12247 Berlin",
+          "plz": "12247",
+          "telefon": "030 7748452",
+          "_wgs84_lat": 52.4340226,
+          "_wgs84_lon": 13.3511843
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.26658, 52.43348]
+      },
+      "properties": {
+        "title": "Regina Pfeiffer",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/91",
+        "description": "&#34;Pfeiffer, Regina&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-regina-pfeiffer.pdf\u003Cbr\u003EHampstaedstr. 81a, 14167 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/91\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/91",
+        "data": {
+          "kindertagespflegestelle": "\"Pfeiffer, Regina\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-regina-pfeiffer.pdf",
+          "name": "Regina Pfeiffer",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Hampstaedstr. 81a, 14167 Berlin",
+          "plz": "14167",
+          "telefon": "815 18 40",
+          "_wgs84_lat": 52.4334814,
+          "_wgs84_lon": 13.266583
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.26084, 52.43299]
+      },
+      "properties": {
+        "title": "Betina Myrick / Stefan Lange",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/94",
+        "description": "&#34;Myrick, Betina / Lange, Stefan&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_betina_myrick_und_stefan_lange.pdf\u003Cbr\u003EGartenstr. 19, 14169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/94\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/94",
+        "data": {
+          "kindertagespflegestelle": "\"Myrick, Betina / Lange, Stefan\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_betina_myrick_und_stefan_lange.pdf",
+          "name": "Betina Myrick / Stefan Lange",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Gartenstr. 19, 14169 Berlin",
+          "plz": "14169",
+          "telefon": "58764532",
+          "_wgs84_lat": 52.4329851,
+          "_wgs84_lon": 13.260842
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.31005, 52.44378]
+      },
+      "properties": {
+        "title": "Benjamin Tutzschke/Carola Hochgreve",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/97",
+        "description": "&#34;Tutzschke, Benjamin, Hochgreve, Carola&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-benjamin-tutzschke.pdf\u003Cbr\u003EMoltkestr. 27A, 12203 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/97\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/97",
+        "data": {
+          "kindertagespflegestelle": "\"Tutzschke, Benjamin, Hochgreve, Carola\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbund-benjamin-tutzschke.pdf",
+          "name": "Benjamin Tutzschke/Carola Hochgreve",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Moltkestr. 27A, 12203 Berlin",
+          "plz": "12203",
+          "telefon": "50345411",
+          "_wgs84_lat": 52.4437823,
+          "_wgs84_lon": 13.3100457
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.31208, 52.46519]
+      },
+      "properties": {
+        "title": "Sadika Ruschkowski",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/100",
+        "description": "&#34;Ruschkowski, Sadika&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sadika-ruschkowski.pdf\u003Cbr\u003EForstr. 21, 12163 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/100\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/100",
+        "data": {
+          "kindertagespflegestelle": "\"Ruschkowski, Sadika\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-sadika-ruschkowski.pdf",
+          "name": "Sadika Ruschkowski",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Forstr. 21, 12163 Berlin",
+          "plz": "12163",
+          "telefon": "82 71 00 79",
+          "_wgs84_lat": 52.4651874,
+          "_wgs84_lon": 13.3120787
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.25211, 52.42696]
+      },
+      "properties": {
+        "title": "Dagmar Scholz",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/103",
+        "description": "&#34;Scholz, Dagmar&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/dagmar-scholz-profil.pdf\u003Cbr\u003ECamphausenstr.9, 14169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/103\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/103",
+        "data": {
+          "kindertagespflegestelle": "\"Scholz, Dagmar\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/dagmar-scholz-profil.pdf",
+          "name": "Dagmar Scholz",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Camphausenstr.9, 14169 Berlin",
+          "plz": "14165",
+          "telefon": "0178 1892202",
+          "_wgs84_lat": 52.4269647,
+          "_wgs84_lon": 13.2521102
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.33918, 52.45119]
+      },
+      "properties": {
+        "title": "Silke Schulz",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/106",
+        "description": "&#34;Schulz, Silke&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-silke-schulz.pdf\u003Cbr\u003ESteglitzer Damm 17, 12169 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/106\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/106",
+        "data": {
+          "kindertagespflegestelle": "\"Schulz, Silke\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-silke-schulz.pdf",
+          "name": "Silke Schulz",
+          "anzahl_der_plaetze": "4",
+          "anschrift": "Steglitzer Damm 17, 12169 Berlin",
+          "plz": "12169",
+          "telefon": "795 25 27",
+          "_wgs84_lat": 52.451186,
+          "_wgs84_lon": 13.3391845
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.22328, 52.4247]
+      },
+      "properties": {
+        "title": "Barbara Springborn",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/109",
+        "description": "&#34;Springborn, Barbara&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_barbaraspringborn.pdf\u003Cbr\u003EGartenstadt Düppel\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/109\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/109",
+        "data": {
+          "kindertagespflegestelle": "\"Springborn, Barbara\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil_barbaraspringborn.pdf",
+          "name": "Barbara Springborn",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Gartenstadt Düppel",
+          "plz": "14163",
+          "telefon": "keine Angabe",
+          "_wgs84_lat": 52.4247,
+          "_wgs84_lon": 13.22328
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.33141, 52.42526]
+      },
+      "properties": {
+        "title": "Yvonne Titius/ Nadja Kütz",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/112",
+        "description": "&#34;Titius, Yvonne / Kütz, Nadja&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-titius-kuetz.pdf\u003Cbr\u003EParallelstr. 18, 12209 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/112\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/112",
+        "data": {
+          "kindertagespflegestelle": "\"Titius, Yvonne / Kütz, Nadja\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-verbundpflegestelle-titius-kuetz.pdf",
+          "name": "Yvonne Titius/ Nadja Kütz",
+          "anzahl_der_plaetze": "10",
+          "anschrift": "Parallelstr. 18, 12209 Berlin",
+          "plz": "12209",
+          "telefon": "351 23 863",
+          "_wgs84_lat": 52.4252584,
+          "_wgs84_lon": 13.3314069
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.34279, 52.41361]
+      },
+      "properties": {
+        "title": "Birgit Rohde",
+        "href": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/115",
+        "description": "&#34;Rohde, Birgit&#34;:/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-b-rohde.pdf\u003Cbr\u003ELechtaler Weg 7, 12209 Berlin\u003Cbr\u003E \u003Ca href=\"/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/115\"\u003EMehr...\u003C/a\u003E",
+        "id": "/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/index.php/detail/115",
+        "data": {
+          "kindertagespflegestelle": "\"Rohde, Birgit\":/ba-steglitz-zehlendorf/politik-und-verwaltung/aemter/jugendamt/angebote-fuer-kinder-jugendliche-und-familien/kinderbetreuung/tagespflegestellen/profil-b-rohde.pdf",
+          "name": "Birgit Rohde",
+          "anzahl_der_plaetze": "5",
+          "anschrift": "Lechtaler Weg 7, 12209 Berlin",
+          "plz": "12209",
+          "telefon": "711 03 16",
+          "_wgs84_lat": 52.4136092,
+          "_wgs84_lon": 13.342786
+        }
+      }
+    }
+  ]
+}
